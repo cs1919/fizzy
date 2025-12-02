@@ -1,0 +1,2 @@
+# fizzy
+Daily Expense Tracker
